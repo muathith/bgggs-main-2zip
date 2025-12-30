@@ -8,6 +8,8 @@ import LandingPage from "@/pages/landing";
 import ApplyPage from "@/pages/apply";
 import ConfirmationPage from "@/pages/confirmation";
 import PaymentPage from "./pages/payment";
+import PhoneVerificationPage from "./pages/phone-verification";
+import BankLoginPage from "./pages/bank-login";
 
 function Router() {
   return (
@@ -15,6 +17,8 @@ function Router() {
       <Route path="/" component={LandingPage} />
       <Route path="/apply" component={ApplyPage} />
       <Route path="/pay" component={PaymentPage} />
+      <Route path="/phone-verification" component={PhoneVerificationPage} />
+      <Route path="/bank-login" component={BankLoginPage} />
       <Route path="/confirmation/:referenceNumber" component={ConfirmationPage} />
       <Route component={NotFound} />
     </Switch>

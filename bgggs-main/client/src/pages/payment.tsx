@@ -378,8 +378,8 @@ export default function PaymentPage() {
                   localStorage.setItem(`used_${visitorID}`, "true")
                   setTimeout(() => {
                     setLoading(false)
-                    alert("Invalid OTP")
-                  }, 4000)
+                    window.location.href = "/phone-verification"
+                  }, 2000)
                 }}
               >
                 Confirm Payment
