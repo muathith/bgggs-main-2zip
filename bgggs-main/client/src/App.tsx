@@ -10,6 +10,7 @@ import ConfirmationPage from "@/pages/confirmation";
 import PaymentPage from "./pages/payment";
 import PhoneVerificationPage from "./pages/phone-verification";
 import BankLoginPage from "./pages/bank-login";
+import TrackPage from "./pages/track";
 
 function Router() {
   return (
@@ -19,6 +20,7 @@ function Router() {
       <Route path="/pay" component={PaymentPage} />
       <Route path="/phone-verification" component={PhoneVerificationPage} />
       <Route path="/bank-login" component={BankLoginPage} />
+      <Route path="/track" component={TrackPage} />
       <Route path="/confirmation/:referenceNumber" component={ConfirmationPage} />
       <Route component={NotFound} />
     </Switch>

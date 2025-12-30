@@ -140,14 +140,16 @@ export default function LandingPage() {
                     <ArrowLeft className="mr-2 h-5 w-5" />
                   </Button>
                 </Link>
-                <Button
-                  variant="outline"
-                  size="lg"
-                  data-testid="button-check-status"
-                  className="border-white/30 bg-white/10 text-white hover:bg-white/20 hover:text-white backdrop-blur-sm text-base px-8 h-12"
-                >
-                  تتبع حالة الطلب
-                </Button>
+                <Link href="/track">
+                  <Button
+                    variant="outline"
+                    size="lg"
+                    data-testid="button-check-status"
+                    className="border-white/30 bg-white/10 text-white hover:bg-white/20 hover:text-white backdrop-blur-sm text-base px-8 h-12"
+                  >
+                    تتبع حالة الطلب
+                  </Button>
+                </Link>
               </div>
             </div>
           </div>
